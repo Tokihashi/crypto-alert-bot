@@ -4,7 +4,7 @@ import requests
 import sqlite3
 import telebot
 
-BOT_TOKEN = "8991339663:AAEo80SxpYcDOE4xDzEgxIdB5NqcVkwY5Bk"
+BOT_TOKEN = "YOUR_TOKEN"
 bot = telebot.TeleBot(BOT_TOKEN)
 
 def get_crypto_price(coin_id="bitcoin", currency="usd"):
